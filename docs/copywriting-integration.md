@@ -2,7 +2,7 @@
 
 Проект использует исходную методичку из [promt-copywriting](https://github.com/BermanRoman/promt-copywriting), а не её переписанную версию.
 
-В [dependencies.json](../dependencies.json) закреплены источник, файл `methodology-copywriting.md`, ревизия `bb091b6003f836106d09ed2bd5e91a8fb5d961dd` и SHA-256 содержимого.
+В [dependencies.json](../dependencies.json) закреплены источник, файл `methodology-copywriting.md`, ревизия `13f9cb1fa8adf0e11b6bc61ac0ab3e9c8b5061ee` и SHA-256 содержимого.
 
 Копия методички в этом репозитории не хранится.
 
@@ -13,7 +13,7 @@
 ```sh
 cd ..
 git clone https://github.com/BermanRoman/promt-copywriting.git promt-copywriting
-git -C promt-copywriting checkout --detach bb091b6003f836106d09ed2bd5e91a8fb5d961dd
+git -C promt-copywriting checkout --detach 13f9cb1fa8adf0e11b6bc61ac0ab3e9c8b5061ee
 cd promt-personality
 ```
 
